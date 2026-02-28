@@ -150,7 +150,7 @@ a:hover {
 
 section {
   padding-top: 4vh;
-  height: 96vh;
+  height: 66vh;
   margin: 0 10rem;
   box-sizing: border-box;
   min-height: fit-content;
@@ -205,6 +205,7 @@ section {
 .title {
   font-size: 3rem;
   text-align: center;
+  padding-bottom: 70px;
 }
 
 #socials-container {
